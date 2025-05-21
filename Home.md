@@ -1,1 +1,1 @@
-# Welcome to the FEM & CFD wiki!
+# Welcome to the FEA & CFD wiki!
